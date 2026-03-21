@@ -150,10 +150,6 @@ cp lark-mcp/SKILL.md ~/.claude/skills/lark-mcp.md
 搜索包含"Q4 季度报告"的飞书文档
 ```
 
-## 💡 用法示例
-
-所有工具均以 `mcp__lark-mcp__` 为前缀，由 AI 自动调用，无需手动输入工具名称。
-
 ### 创建项目管理表格
 
 ```
@@ -244,7 +240,7 @@ http://localhost:3000/callback
 ### AI 提示"工具未找到"
 
 - MCP 服务未启动——检查配置文件中的 `mcpServers` 是否正确
-- 是否mcp配置中加入了-t，他会限制工具shumu
+- 是否mcp配置中加入了-t等，他会限制工具数目和内容
 - 重启 AI 客户端
 
 ### 错误码 99991663
