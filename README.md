@@ -244,7 +244,7 @@ http://localhost:3000/callback
 ### AI 提示"工具未找到"
 
 - MCP 服务未启动——检查配置文件中的 `mcpServers` 是否正确
-- 工具名须以 `mcp__lark-mcp__` 开头（用连字符，不是下划线）
+- 是否mcp配置中加入了-t，他会限制工具shumu
 - 重启 AI 客户端
 
 ### 错误码 99991663
